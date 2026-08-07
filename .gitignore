@@ -1,0 +1,23 @@
+﻿# System files
+Thumbs.db
+.DS_Store
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+*.log
+
+# Node/npm dependencies
+node_modules/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Visual Studio Code
+.vscode/
+
+# Build artifacts
+dist/
+build/
